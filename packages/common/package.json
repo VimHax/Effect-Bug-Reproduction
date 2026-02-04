@@ -1,0 +1,26 @@
+{
+    "name": "@abcd/common",
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "prepare": "effect-language-service patch"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@effect/language-service": "catalog:",
+        "@types/node": "catalog:",
+        "typescript": "catalog:"
+    },
+    "dependencies": {
+        "effect": "catalog:"
+    },
+    "exports": {
+        "./types": {
+            "import": "./dist/types.js",
+            "types": "./dist/types.d.ts"
+        }
+    }
+}

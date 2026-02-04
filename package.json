@@ -1,0 +1,14 @@
+{
+	"name": "abcd",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"prepare": "effect-language-service patch"
+	},
+	"devDependencies": {
+		"@effect/language-service": "catalog:",
+		"@types/node": "catalog:",
+		"typescript": "catalog:"
+	}
+}

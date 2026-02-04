@@ -1,0 +1,24 @@
+{
+    "name": "Debian",
+    "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+    "features": {
+        "ghcr.io/devcontainers/features/node:1": {
+            "nodeGypDependencies": true,
+            "installYarnUsingApt": true,
+            "version": "22.21.1",
+            "pnpmVersion": "10.20.0",
+            "nvmVersion": "latest"
+        }
+    },
+
+    "workspaceMount": "",
+    "runArgs": [
+        "--volume=${localWorkspaceFolder}:/workspaces/${localWorkspaceFolderBasename}:Z"
+    ],
+
+    "customizations": {
+        "vscode": {
+            "extensions": []
+        }
+    }
+}

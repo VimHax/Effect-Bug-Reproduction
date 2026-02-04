@@ -1,0 +1,13 @@
+{
+	"extends": "../../tsconfig.base.json",
+	"compilerOptions": {
+		"baseUrl": ".",
+		"rootDir": "lib",
+		"outDir": "dist",
+		"tsBuildInfoFile": "dist/tsconfig.lib.tsbuildinfo",
+		"lib": ["esnext"],
+		"types": ["node"]
+	},
+	"include": ["lib/**/*.ts"],
+	"references": []
+}

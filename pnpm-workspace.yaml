@@ -1,0 +1,12 @@
+packages:
+  - packages/*
+
+catalog:
+  '@effect/language-service': ^0.72.1
+  '@types/node': 24.8.1
+  effect: 3.19.15
+  typescript: 5.9.3
+
+catalogMode: strict
+
+cleanupUnusedCatalogs: true
